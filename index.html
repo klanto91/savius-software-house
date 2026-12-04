@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Savius Software House · Custom Trading Software Development</title>
+  <meta name="description" content="We build trading bots, custom indicators, trade copiers and API integrations for MetaTrader, NinjaTrader, TradingView and cTrader. Written specification, fixed price, your source code.">
+  <meta name="theme-color" content="#dbdddc">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Savius Software House">
+  <meta property="og:title" content="Savius Software House · Custom Trading Software Development">
+  <meta property="og:description" content="Trading bots, indicators, trade copiers and API integrations, built to your rules. Written specification, fixed price, your source code.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Savius Software House, home">
+        <img src="assets/logo-positivo.svg" alt="Savius" width="104" height="27">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-name">Software House</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn--small header-cta" href="contact.html">Send your project</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap grid">
+        <div class="hero-copy">
+          <h1 id="hero-title">Trading software, built to your rules<span class="dot" aria-hidden="true"></span></h1>
+          <p class="hero-lede">You bring the logic. We write the spec with you, fix the price and deliver code for MetaTrader, NinjaTrader, TradingView, cTrader and more.</p>
+          <div class="hero-actions">
+            <a class="btn" href="contact.html">Send your project <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+            <a class="textlink" href="services.html">See what we build <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+          </div>
+        </div>
+
+        <figure class="spec" data-spec aria-label="Illustrative example: three trading rules and the MQL5 code that implements them">
+          <div class="spec-bar">
+            <span>london_breakout.spec</span>
+            <span class="spec-tag">Example</span>
+          </div>
+          <div class="spec-section">
+            <p class="spec-label"><span class="sq" aria-hidden="true"></span>Rules you send us</p>
+            <ol class="spec-rules">
+              <li data-rule="1" tabindex="0">Buy when a candle closes above the London session high.</li>
+              <li data-rule="2" tabindex="0">Risk 0.5% of the balance. Stop below the session low.</li>
+              <li data-rule="3" tabindex="0">At −$1,500 on the day, close everything and stop until tomorrow.</li>
+            </ol>
+          </div>
+          <div class="spec-section">
+            <p class="spec-label"><span class="sq" aria-hidden="true"></span>What we deliver, in MQL5</p>
+          </div>
+          <pre class="spec-code"><code><span class="ln" data-rule="1"><span class="k">if</span>(Close(1) &gt; LondonHigh() &amp;&amp; !HasPosition())</span><span class="ln" data-rule="2">   Buy(LotsForRisk(<span class="n">0.5</span>, SessionLow()));</span><span class="ln" aria-hidden="true">&nbsp;</span><span class="ln" data-rule="3"><span class="k">if</span>(DailyPnL() &lt;= <span class="n">-1500.0</span>) {</span><span class="ln" data-rule="3">   CloseAll();</span><span class="ln" data-rule="3">   LockUntil(NextSessionOpen());</span><span class="ln" data-rule="3">}</span></code></pre>
+        </figure>
+        <p class="spec-caption">Illustrative example. Your project starts from your own rules.</p>
+      </div>
+
+      <div class="platforms">
+        <div class="wrap">
+          <ul aria-label="Platforms we develop for">
+            <li>MetaTrader 4</li>
+            <li>MetaTrader 5</li>
+            <li>NinjaTrader 8</li>
+            <li>TradingView</li>
+            <li>cTrader</li>
+            <li>TradeStation</li>
+            <li>Interactive Brokers</li>
+            <li>Thinkorswim</li>
+            <li>Quantower</li>
+            <li>Tradovate</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="build-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="build-title">What we build</h2>
+          <a class="textlink" href="services.html">All services <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        </div>
+        <ul class="index">
+          <li><a href="services.html#bots"><span class="index-name"><span class="sq" aria-hidden="true"></span>Trading bots</span><span class="index-desc">Your entry, exit and risk rules running on their own, with position management and account checks.</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+          <li><a href="services.html#indicators"><span class="index-name"><span class="sq" aria-hidden="true"></span>Custom indicators</span><span class="index-desc">Your calculations, alerts and multi-timeframe logic on the chart, drawn the way you read the market.</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+          <li><a href="services.html#trade-copiers"><span class="index-name"><span class="sq" aria-hidden="true"></span>Trade copiers</span><span class="index-desc">Trades copied between accounts and platforms, with your sizing, symbol mapping and per-account limits.</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+          <li><a href="services.html#signal-copiers"><span class="index-name"><span class="sq" aria-hidden="true"></span>Signal copiers</span><span class="index-desc">Telegram, Discord, webhook or API signals, parsed, checked and executed in your accounts.</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+          <li><a href="services.html#prop-automation"><span class="index-name"><span class="sq" aria-hidden="true"></span>Prop trading automation</span><span class="index-desc">Daily loss, drawdown, position size and trading hours enforced in code, across evaluation and funded accounts.</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+          <li><a href="services.html#conversion"><span class="index-name"><span class="sq" aria-hidden="true"></span>Cross-platform conversion</span><span class="index-desc">An indicator or EA you already own, rewritten for another platform and checked against the original.</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+          <li><a href="services.html#api-integration"><span class="index-name"><span class="sq" aria-hidden="true"></span>Trading API integration</span><span class="index-desc">Your software connected to brokers, exchanges and data feeds over REST, WebSocket, FIX or webhooks.</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+          <li><a href="services.html#custom-software"><span class="index-name"><span class="sq" aria-hidden="true"></span>Custom trading software</span><span class="index-desc">Standalone systems in Python or C#: strategy engines, risk monitors, dashboards, data pipelines.</span><svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--continue process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="process-title">How a project runs</h2>
+          <a class="textlink" href="services.html#process">The process in detail <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        </div>
+        <ol class="stations" data-stations>
+          <li class="station">
+            <span class="station-num">Step 1</span>
+            <h3>Technical assessment</h3>
+            <p>Free. We study your idea, platform, broker and data.</p>
+          </li>
+          <li class="station">
+            <span class="station-num">Step 2</span>
+            <h3>Specification</h3>
+            <p>Logic, inputs, exceptions and acceptance examples. You approve every line.</p>
+          </li>
+          <li class="station station--lock">
+            <span class="station-num">Step 3</span>
+            <h3>Fixed quote</h3>
+            <p>Price, scope and timeline, agreed in writing.</p>
+            <span class="station-lock">The price locks here</span>
+          </li>
+          <li class="station">
+            <span class="station-num">Step 4</span>
+            <h3>Development</h3>
+            <p>You talk to the developer writing your code.</p>
+          </li>
+          <li class="station">
+            <span class="station-num">Step 5</span>
+            <h3>Testing</h3>
+            <p>Historical data, simulation, then your own check.</p>
+          </li>
+          <li class="station">
+            <span class="station-num">Step 6</span>
+            <h3>Delivery and support</h3>
+            <p>Source code, installation help and fixes after delivery.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--paper guarantees" aria-labelledby="hold-title">
+      <div class="wrap grid">
+        <h2 id="hold-title">What you can hold us to</h2>
+        <div class="promises">
+          <div class="promise">
+            <h3><span class="sq" aria-hidden="true"></span>A written specification before any code</h3>
+            <p>Logic, inputs, exceptions and acceptance examples, on paper. You approve it before we start.</p>
+          </div>
+          <div class="promise">
+            <h3><span class="sq" aria-hidden="true"></span>A fixed price</h3>
+            <p>We agree scope, price and timeline up front. You will not find an hourly meter running in the background.</p>
+          </div>
+          <div class="promise">
+            <h3><span class="sq" aria-hidden="true"></span>Your code and your IP</h3>
+            <p>On final payment you get the source code and full ownership. We never reuse or resell your strategy.</p>
+          </div>
+          <div class="promise">
+            <h3><span class="sq" aria-hidden="true"></span>An NDA before you share</h3>
+            <p>Sign it first, then send the logic. Only the developers on your project see it.</p>
+          </div>
+          <div class="promise">
+            <h3><span class="sq" aria-hidden="true"></span>Tests before you trade live</h3>
+            <p>We run it on historical data and in simulation where the platform allows. You check the result against the acceptance examples.</p>
+          </div>
+          <div class="promise">
+            <h3><span class="sq" aria-hidden="true"></span>Support after delivery</h3>
+            <p>Bug fixes, corrections against the specification, and help with installation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--ink section--note origin" aria-label="Where Savius comes from">
+      <div class="wrap grid">
+        <p class="origin-line">Savius started as a proprietary trading firm<span class="accent">:</span> we know evaluation rules, daily loss limits and copier delays from the inside.</p>
+        <p class="origin-note"><span class="sq" aria-hidden="true"></span><span>We also build and maintain our own tools, such as the Savius Zone indicator.</span></p>
+      </div>
+    </section>
+
+    <section class="section who" aria-labelledby="who-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="who-title">Who we work with</h2>
+        </div>
+        <ul class="who-list">
+          <li>Traders taking their first step into automation</li>
+          <li>Individual traders</li>
+          <li>Prop firm traders</li>
+          <li>Trading educators</li>
+          <li>Indicator and tool vendors</li>
+          <li>Trading businesses</li>
+          <li>Systematic traders</li>
+          <li>Small funds and trading teams</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--orange close" aria-labelledby="close-title">
+      <div class="wrap grid">
+        <h2 id="close-title">Tell us what you trade and what you need built.</h2>
+        <p class="close-body">Send the rules, a screenshot or the code you already have. You do not need a full specification: we write it with you. We reply with questions, a scope and a fixed quote.</p>
+        <div class="close-action">
+          <a class="btn btn--ink" href="contact.html">Send your project <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="grid footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Savius Software House, home">
+            <img src="assets/logo-negativo.svg" alt="Savius" width="104" height="27">
+            <span class="brand-sep" aria-hidden="true"></span>
+            <span class="brand-name">Software House</span>
+          </a>
+          <p>Custom trading software for traders, prop traders and trading businesses.</p>
+        </div>
+        <div class="footer-col footer-nav">
+          <p class="footer-title">Pages</p>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <p class="footer-title">Contact</p>
+          <ul>
+            <li><a href="mailto:dev@savius.com">dev@savius.com</a></li>
+            <li><a href="contact.html">Send your project</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="disclaimer">
+        <p><strong>Risk and disclaimer.</strong> Savius Software House develops software for market analysis, trade automation and trade management. We do not manage client funds and we do not give financial, investment or trading advice. Trading financial instruments carries a high risk of loss, and you can lose more than you invest. Software cannot make a strategy profitable; simulated or past results do not predict future results. You decide how to use the software you commission, at your own risk.</p>
+        <div class="legal">
+          <span>© 2026 Savius LLC</span>
+          <span>Savius Software House</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>

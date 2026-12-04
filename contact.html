@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact · Savius Software House</title>
+  <meta name="description" content="Send your trading software project to Savius Software House. Free technical assessment, written specification and a fixed quote.">
+  <meta name="theme-color" content="#dbdddc">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Savius Software House">
+  <meta property="og:title" content="Contact · Savius Software House">
+  <meta property="og:description" content="Trading bots, indicators, trade copiers and API integrations, built to your rules. Written specification, fixed price, your source code.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html" aria-label="Savius Software House, home">
+        <img src="assets/logo-positivo.svg" alt="Savius" width="104" height="27">
+        <span class="brand-sep" aria-hidden="true"></span>
+        <span class="brand-name">Software House</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a class="btn btn--small header-cta" href="#project-form">Send your project</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="contact-title">
+      <div class="wrap grid">
+        <h1 id="contact-title">Send your project<span class="dot" aria-hidden="true"></span></h1>
+        <p class="lede">A few lines, a screenshot or the code you already have is enough to start. We reply with questions, a scope and a fixed quote.</p>
+      </div>
+    </section>
+
+    <section class="section section--after-hero contact" aria-label="Project form and contact details">
+      <div class="wrap grid">
+        <form class="form-sheet" id="project-form" data-project-form data-to="dev@savius.com" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-name">Name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name">
+              <p class="field-error" id="e-name" data-error-for="name" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email">
+              <p class="field-error" id="e-email" data-error-for="email" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="f-platform">Platform <span class="optional">(optional)</span></label>
+              <select id="f-platform" name="platform">
+                <option value="">Choose a platform</option>
+                <option>MetaTrader 4</option>
+                <option>MetaTrader 5</option>
+                <option>NinjaTrader 8</option>
+                <option>TradingView</option>
+                <option>cTrader</option>
+                <option>TradeStation</option>
+                <option>Interactive Brokers</option>
+                <option>Thinkorswim</option>
+                <option>Quantower</option>
+                <option>Tradovate</option>
+                <option>Other</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-service">What you need <span class="optional">(optional)</span></label>
+              <select id="f-service" name="service">
+                <option value="">Choose a service</option>
+                <option>Trading bot</option>
+                <option>Custom indicator</option>
+                <option>Trade copier</option>
+                <option>Signal copier</option>
+                <option>Prop trading automation</option>
+                <option>Cross-platform conversion</option>
+                <option>Trading API integration</option>
+                <option>Custom trading software</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="f-size">Project size <span class="optional">(optional)</span></label>
+              <select id="f-size" name="size">
+                <option value="">Choose a size</option>
+                <option>Small: one indicator, script or conversion</option>
+                <option>Medium: a bot, a copier or an integration</option>
+                <option>Large: a complete trading system</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="f-message">Describe your project</label>
+              <textarea id="f-message" name="message" required placeholder="What should the software do? Rules, platform, broker, examples." aria-describedby="e-message"></textarea>
+              <p class="field-error" id="e-message" data-error-for="message" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="form-foot">
+            <button class="btn" type="submit">Write the email <svg class="arrow" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h13M11 4.5l5.5 5.5-5.5 5.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></button>
+            <p class="form-note">The button opens your email app with the message ready to send to dev@savius.com. This site stores nothing.</p>
+            <p class="form-status" data-status role="status" aria-live="polite"></p>
+          </div>
+        </form>
+
+        <aside class="contact-side">
+          <div class="side-block">
+            <h2>Prefer to write directly?</h2>
+            <div class="mail-line">
+              <a href="mailto:dev@savius.com">dev@savius.com</a>
+              <button class="copy-btn" type="button" data-copy="dev@savius.com">Copy address</button>
+            </div>
+          </div>
+          <div class="side-block">
+            <h2>What helps us quote faster</h2>
+            <ul class="checklist">
+              <li><span class="sq" aria-hidden="true"></span>The platform and the broker you use</li>
+              <li><span class="sq" aria-hidden="true"></span>Your rules, step by step, even rough</li>
+              <li><span class="sq" aria-hidden="true"></span>Screenshots or examples of the result you expect</li>
+              <li><span class="sq" aria-hidden="true"></span>Existing code, if you have it</li>
+              <li><span class="sq" aria-hidden="true"></span>Your deadline</li>
+            </ul>
+          </div>
+          <div class="side-block">
+            <h2>What happens next</h2>
+            <ol class="next-steps">
+              <li>We read your message and send our questions.</li>
+              <li>We write the specification together.</li>
+              <li>You receive a fixed quote. Development starts only when you approve it.</li>
+            </ol>
+          </div>
+          <p class="company">Savius LLC · dev@savius.com</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="grid footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="Savius Software House, home">
+            <img src="assets/logo-negativo.svg" alt="Savius" width="104" height="27">
+            <span class="brand-sep" aria-hidden="true"></span>
+            <span class="brand-name">Software House</span>
+          </a>
+          <p>Custom trading software for traders, prop traders and trading businesses.</p>
+        </div>
+        <div class="footer-col footer-nav">
+          <p class="footer-title">Pages</p>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-contact">
+          <p class="footer-title">Contact</p>
+          <ul>
+            <li><a href="mailto:dev@savius.com">dev@savius.com</a></li>
+            <li><a href="contact.html">Send your project</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="disclaimer">
+        <p><strong>Risk and disclaimer.</strong> Savius Software House develops software for market analysis, trade automation and trade management. We do not manage client funds and we do not give financial, investment or trading advice. Trading financial instruments carries a high risk of loss, and you can lose more than you invest. Software cannot make a strategy profitable; simulated or past results do not predict future results. You decide how to use the software you commission, at your own risk.</p>
+        <div class="legal">
+          <span>© 2026 Savius LLC</span>
+          <span>Savius Software House</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/main.js" defer></script>
+</body>
+</html>
